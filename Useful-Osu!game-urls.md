@@ -1,1 +1,2 @@
 - [osu!api](https://github.com/ppy/osu-api/wiki)
+- [Tillerino's repositories, including several related to Osu!](https://github.com/Tillerino?tab=repositories)
