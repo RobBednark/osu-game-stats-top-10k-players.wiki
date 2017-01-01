@@ -1,3 +1,3 @@
-- [osu!api](https://github.com/ppy/osu-api/wiki)
-- [Tillerino's repositories, including several related to Osu!](https://github.com/Tillerino?tab=repositories)
+- [https://github.com/ppy/osu-api/wiki](https://github.com/ppy/osu-api/wiki) - the osu! API
+- [https://github.com/Tillerino?tab=repositories](https://github.com/Tillerino?tab=repositories) - Tillerino's repositories, including several related to Osu!
 - [https://github.com/khazhyk/osuapi](https://github.com/khazhyk/osuapi) - Python wrapper for the Osu! API; can be installed with `pip install osuapi`
