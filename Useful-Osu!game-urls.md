@@ -2,3 +2,5 @@
 - [https://github.com/Tillerino?tab=repositories](https://github.com/Tillerino?tab=repositories) - Tillerino's repositories, including several related to Osu!
 - [https://github.com/khazhyk/osuapi](https://github.com/khazhyk/osuapi) - Python wrapper for the Osu! API; can be installed with `pip install osuapi`
 - [https://github.com/albinohat/osu-apy](https://github.com/albinohat/osu-apy) - another Python wrapper for the Osu! API
+- https://www.reddit.com/r/osugame/comments/5mg09u/hey_guys_i_made_a_site_for_some_neat_osu_stats/ -- reddit post for `osuchan` site
+- [https://syrin.me/osuchan](https://syrin.me/osuchan)
